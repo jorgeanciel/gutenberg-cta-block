@@ -1,0 +1,20 @@
+{
+  "apiVersion": 2,
+  "name": "plugin-cta/cta",
+  "title": "CTA Block",
+  "category": "widgets",
+  "icon": "megaphone",
+  "description": "Custom Call To Action block.",
+  "textdomain": "plugin-cta",
+  "attributes": {
+    "title": { "type": "string", "default": "" },
+    "content": { "type": "string", "default": "" },
+    "buttonText": { "type": "string", "default": "" },
+    "buttonUrl": { "type": "string", "default": "" },
+    "imageUrl": { "type": "string", "default": "" },
+    "size": { "type": "string", "default": "medium" }
+  },
+  "editorScript": "file:./build/index.js",
+  "editorStyle": "file:./build/index.css",
+  "style": "file:./build/style-index.css"
+}

@@ -1,0 +1,17 @@
+{
+  "name": "plugin-cta",
+  "version": "1.0.0",
+  "description": "Custom Gutenberg CTA Block",
+  "author": "Jorge Luis Chirinos",
+  "license": "GPL-2.0-or-later",
+  "main": "build/index.js",
+  "scripts": {
+    "start": "wp-scripts start",
+    "build": "wp-scripts build",
+    "lint:js": "wp-scripts lint-js",
+    "lint:css": "wp-scripts lint-style"
+  },
+  "devDependencies": {
+    "@wordpress/scripts": "^26.0.0"
+  }
+}
